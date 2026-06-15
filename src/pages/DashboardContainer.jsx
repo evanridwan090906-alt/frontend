@@ -7,7 +7,7 @@ import axios from 'axios';
 // ─────────────────────────────────────────────────────────────────────────────
 const BRAND      = 'Nexora POS';
 const TAGLINE    = 'Intelligent Retail Cloud';
-const API_BASE   = 'http://127.0.0.1:8000';
+const API_BASE   = 'https://backend-production-0045.up.railway.app';
 const TAX        = 0.11;
 
 const CARD_COLORS = [

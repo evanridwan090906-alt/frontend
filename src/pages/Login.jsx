@@ -123,7 +123,7 @@ export default function Login() {
             <span className="text-primary-400 text-lg shrink-0">💡</span>
             <div className="text-xs text-primary-300">
               <div className="font-semibold mb-1">Demo: Buka /register di Laravel untuk membuat akun</div>
-              <div className="text-primary-400">URL: <code className="text-primary-300">http://127.0.0.1:8000/register</code></div>
+              <div className="text-primary-400">URL: <code className="text-primary-300">https://backend-production-0045.up.railway.app/register</code></div>
             </div>
           </div>
 

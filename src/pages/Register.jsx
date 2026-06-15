@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import axios from 'axios'
 
-const API_BASE = import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000/api/auth'
+const API_BASE = import.meta.env.VITE_API_URL || 'https://backend-production-0045.up.railway.app'
 
 export default function Register() {
   const navigate = useNavigate()
